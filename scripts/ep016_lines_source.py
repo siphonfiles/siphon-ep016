@@ -39,7 +39,7 @@ vo("a3", "For a few days, almost nobody had a reason to go near the basement.", 
 vo("a4", "Inside that basement were three thousand two hundred and fifty safe deposit boxes.", "S1")
 vo("a5", "People kept cash there. Gold. Jewellery. Family things. Some kept their whole savings.", "S3, S8")
 vo("a5b", "Almost no one tells the bank what is inside a box. That is the point of a box. Only the owner knows.", "S4")
-vo("a6", "One retired customer had stored the money from selling her flat. Almost four hundred thousand euros, her lawyer says.", "S8")
+vo("a6", "One retired customer had kept the money from selling a flat in there. Almost four hundred thousand euros, according to the lawyer.", "S8")
 vo("a7", "Under the standard insurance, each box was covered for ten thousand three hundred euros.", "S1, S4")
 vo("a8", "Remember that number.", None)
 vo("a8b", "Because what happened next turned on two things. What was really in those boxes. And whether anyone could prove it.", None)

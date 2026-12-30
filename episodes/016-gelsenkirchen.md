@@ -1,6 +1,6 @@
 # Ep. 015 — The $6.3 Billion Binance Hack: Where Did the Money Go?
 
-Script v1, 84 lines, 1370 words. Facts: research/ep016-facts.md.
+Script v1, 84 lines, 1373 words. Facts: research/ep016-facts.md.
 
 - `t1` At six in the morning, on the Saturday after Christmas, a fire alarm went off inside a savings bank in the German city of Gelsenkirchen.  _[S1]_
 - `t2` Police and twenty firefighters arrived. No smoke. No smell of fire. No damage.  _[S1, S2]_
@@ -21,7 +21,7 @@ Script v1, 84 lines, 1370 words. Facts: research/ep016-facts.md.
 - `a4` Inside that basement were three thousand two hundred and fifty safe deposit boxes.  _[S1]_
 - `a5` People kept cash there. Gold. Jewellery. Family things. Some kept their whole savings.  _[S3, S8]_
 - `a5b` Almost no one tells the bank what is inside a box. That is the point of a box. Only the owner knows.  _[S4]_
-- `a6` One retired customer had stored the money from selling her flat. Almost four hundred thousand euros, her lawyer says.  _[S8]_
+- `a6` One retired customer had kept the money from selling a flat in there. Almost four hundred thousand euros, according to the lawyer.  _[S8]_
 - `a7` Under the standard insurance, each box was covered for ten thousand three hundred euros.  _[S1, S4]_
 - `a8` Remember that number.
 - `a8b` Because what happened next turned on two things. What was really in those boxes. And whether anyone could prove it.
