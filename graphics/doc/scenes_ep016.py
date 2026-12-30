@@ -107,7 +107,7 @@ def weekend(ctx, t, d, upto=6, source=None):
 def alarm_log(ctx, t, d, source=None):
     a = fade_io(t, d)
     rows = [("06:00", "Fire alarm from the bank", RED), ("06:15", "Police + 20 firefighters arrive", INK),
-            ("06:2x", "No smoke · no smell · no damage", GREY), ("—", "Vault behind a locked roll shutter", GREY)]
+            ("THEN", "No smoke · no smell · no damage", GREY), ("—", "Vault behind a locked roll shutter", GREY)]
     _label(ctx, "SATURDAY 27 DECEMBER 2025 · THE FIRST ALARM", 260, 230, a, GREY, 22)
     for i, (tm, what, col) in enumerate(rows):
         q = ease_out(prog(t, 0.2 + i * 0.45, 0.45))
@@ -128,7 +128,7 @@ def alarm_log(ctx, t, d, source=None):
 
 
 # ---------------------------------------------------------------- the way in
-def floor_plan(ctx, t, d, upto=5, source=None):
+def floor_plan(ctx, t, d, upto=5, v=0, source=None):
     """A schematic, not the real building: car park -> exit -> corridor -> archive -> wall -> vault."""
     a = fade_io(t, d)
     _tag(ctx, a)
@@ -156,7 +156,7 @@ def floor_plan(ctx, t, d, upto=5, source=None):
         ctx.line_to(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f)
     ctx.stroke()
     ctx.set_dash([])
-    marks = [(540, 640, "EMERGENCY EXIT", 1), (1160, 500, "SILICONE IN THE LOCK", 3), (1500, 470, "DRILLED WALL", 4)]
+    marks = [(540, 640, "EMERGENCY EXIT", 1), (1290, 740, "SILICONE IN THE LOCK", 3), (1500, 470, "DRILLED WALL", 4)]
     for x, y, lab, need in marks:
         if upto >= need:
             q = ease_out(prog(t, 0.8 + need * 0.3, 0.4))
@@ -287,7 +287,7 @@ def left_behind(ctx, t, d, source=None):
 def estimates(ctx, t, d, source=None):
     a = fade_io(t, d)
     _label(ctx, "THE LOSS · POLICE ESTIMATES · MILLIONS OF EUROS", 220, 230, a, GREY, 22)
-    x0, x1 = 300, 1700
+    x0, x1 = 300, 1400
     sc = (x1 - x0) / 170
     y = 520
     _line(ctx, x0, y + 120, x1, y + 120, GREY, a * 0.6, 2)
@@ -303,7 +303,7 @@ def estimates(ctx, t, d, source=None):
     rgba(ctx, RED, a * 0.85)
     ctx.rectangle(x0, y + 10, 150 * sc * q2, 70)
     ctx.fill()
-    _label(ctx, "DEC 2026 · MORE THAN 150", x0, y + 60 + 0, a * q2, INK, 24)
+    _label(ctx, "DEC 2026 · MORE THAN 150", x0 + 150 * sc * q2 + 20, y + 55, a * q2, RED, 24)
     _src(ctx, source, a)
 
 
@@ -365,7 +365,7 @@ def insurance_gap(ctx, t, d, source=None):
     a = fade_io(t, d)
     _label(ctx, "PER BOX · EUROS", 220, 230, a, GREY, 22)
     rows = [("STANDARD INSURANCE", 10300, AMBER), ("ONE CLAIM IN COURT", 49000, INK), ("ANOTHER CLAIM", 400000, RED)]
-    x0, maxw = 620, 1080
+    x0, maxw = 620, 860
     for i, (lab, v, col) in enumerate(rows):
         q = ease_out(prog(t, 0.3 + i * 0.5, 0.7))
         y = 330 + i * 170
@@ -411,7 +411,7 @@ def court_board(ctx, t, d, source=None):
         ctx.rectangle(x, y, 32, 48)
         ctx.stroke()
     _label(ctx, "33 PENDING", 240, 720, a * q, INK, 26)
-    _label(ctx, "UP TO 100 MORE ANNOUNCED", 1060, 830, a * q2, GREY, 22)
+    _label(ctx, "UP TO 100 MORE ANNOUNCED", 1060, 880, a * q2, GREY, 22)
     text(ctx, "PAUSED FOR A COURT EXPERT", 240, 860, AMBER, a * ease_out(prog(t, 2.0, 0.5)), face=HEAD, size=44,
          bold=True)
     _src(ctx, source, a)
