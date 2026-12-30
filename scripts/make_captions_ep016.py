@@ -12,7 +12,7 @@ SHOW = [("At six in the morning, on the Saturday after Christmas,", "At 6 a.m. o
         ("more than a hundred and fifty million euros", "more than €150 million"),
         ("over a hundred and fifty million euros", "over €150 million"),
         ("three thousand two hundred and fifty safe deposit boxes", "3,250 safe deposit boxes"),
-        ("Almost four hundred thousand euros", "Almost €400,000"), ("ten thousand three hundred euros", "€10,300"),
+        ("Almost four hundred thousand euros", "Almost €400,000"), ("ten thousand three hundred euros", "€10,300"), ("pays ten thousand three hundred", "pays €10,300"),
         ("about forty centimetres wide", "about 40 cm wide"), ("ten forty-five on Saturday morning", "10:45 on Saturday morning"),
         ("two forty-four in the afternoon", "14:44"), ("two minutes to four in the morning", "3:58 a.m."),
         ("about two hundred customers", "about 200 customers"), ("ten and ninety million euros", "€10 million and €90 million"),
