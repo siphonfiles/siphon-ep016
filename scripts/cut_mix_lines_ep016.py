@@ -1,5 +1,5 @@
 """Cut every spoken line (Thomas) out of the final ep. 013 audio for an ASR check.
-Usage: python3 scripts/cut_mix_lines_ep015.py <audio.m4a> <timeline.json> <out_dir>"""
+Usage: python3 scripts/cut_mix_lines_ep016.py <audio.m4a> <timeline.json> <out_dir>"""
 import json, os, subprocess, sys
 audio, tl, out = sys.argv[1:4]
 os.makedirs(out, exist_ok=True)

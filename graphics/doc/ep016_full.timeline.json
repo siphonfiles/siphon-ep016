@@ -1,0 +1,649 @@
+{
+ "beats": [
+  {
+   "id": "t1",
+   "kind": "vo",
+   "start": 0.6,
+   "end": 7.567,
+   "text": "At six in the morning, on the Saturday after Christmas, a fire alarm went off inside a savings bank in the German city of Gelsenkirchen."
+  },
+  {
+   "id": "t2",
+   "kind": "vo",
+   "start": 7.927,
+   "end": 13.052,
+   "text": "Police and twenty firefighters arrived. No smoke. No smell of fire. No damage."
+  },
+  {
+   "id": "t3",
+   "kind": "vo",
+   "start": 13.412,
+   "end": 19.868,
+   "text": "The vault was behind a locked roll shutter. Nobody got past it. They called it a false alarm, and they left."
+  },
+  {
+   "id": "t4",
+   "kind": "vo",
+   "start": 20.228,
+   "end": 26.225,
+   "text": "Four and a half hours later, according to the bank's own system, the first safe deposit box was broken open."
+  },
+  {
+   "id": "t5",
+   "kind": "vo",
+   "start": 26.585,
+   "end": 32.157,
+   "text": "By the time anyone looked inside, almost every box in the vault was empty. More than three thousand of them."
+  },
+  {
+   "id": "t6",
+   "kind": "vo",
+   "start": 32.517,
+   "end": 36.375,
+   "text": "Police now put the loss at more than a hundred and fifty million euros."
+  },
+  {
+   "id": "t6b",
+   "kind": "vo",
+   "start": 36.735,
+   "end": 43.136,
+   "text": "That was a year ago. Nobody has been arrested. Nobody has been named. So who were they, and where did the money go?"
+  },
+  {
+   "id": "c0",
+   "kind": "card",
+   "start": 43.486,
+   "end": 45.886,
+   "text": "ONE YEAR LATER"
+  },
+  {
+   "id": "c1",
+   "kind": "card",
+   "start": 46.236,
+   "end": 48.036,
+   "text": "1 \u00b7 THE QUIET DAYS"
+  },
+  {
+   "id": "a1",
+   "kind": "vo",
+   "start": 48.386,
+   "end": 54.229,
+   "text": "The branch sits in Buer, a district in the north of Gelsenkirchen. Next door, a multi-storey car park."
+  },
+  {
+   "id": "a2",
+   "kind": "vo",
+   "start": 54.589,
+   "end": 60.414,
+   "text": "Christmas Eve, 2025, fell on a Wednesday. The bank closed for the holidays, and then for the weekend."
+  },
+  {
+   "id": "a3",
+   "kind": "vo",
+   "start": 60.774,
+   "end": 64.431,
+   "text": "For a few days, almost nobody had a reason to go near the basement."
+  },
+  {
+   "id": "a4",
+   "kind": "vo",
+   "start": 64.791,
+   "end": 69.318,
+   "text": "Inside that basement were three thousand two hundred and fifty safe deposit boxes."
+  },
+  {
+   "id": "a5",
+   "kind": "vo",
+   "start": 69.678,
+   "end": 74.727,
+   "text": "People kept cash there. Gold. Jewellery. Family things. Some kept their whole savings."
+  },
+  {
+   "id": "a5b",
+   "kind": "vo",
+   "start": 75.087,
+   "end": 80.688,
+   "text": "Almost no one tells the bank what is inside a box. That is the point of a box. Only the owner knows."
+  },
+  {
+   "id": "a6",
+   "kind": "vo",
+   "start": 81.048,
+   "end": 87.644,
+   "text": "One retired customer had stored the money from selling her flat. Almost four hundred thousand euros, her lawyer says."
+  },
+  {
+   "id": "a7",
+   "kind": "vo",
+   "start": 88.004,
+   "end": 92.611,
+   "text": "Under the standard insurance, each box was covered for ten thousand three hundred euros."
+  },
+  {
+   "id": "a8",
+   "kind": "vo",
+   "start": 92.971,
+   "end": 97.17,
+   "text": "Remember that number."
+  },
+  {
+   "id": "a8b",
+   "kind": "vo",
+   "start": 97.53,
+   "end": 103.636,
+   "text": "Because what happened next turned on two things. What was really in those boxes. And whether anyone could prove it."
+  },
+  {
+   "id": "c2",
+   "kind": "card",
+   "start": 103.986,
+   "end": 105.786,
+   "text": "2 \u00b7 THE WAY IN"
+  },
+  {
+   "id": "b1",
+   "kind": "vo",
+   "start": 106.136,
+   "end": 109.767,
+   "text": "The thieves didn't come through the front door. They came from the car park."
+  },
+  {
+   "id": "b2",
+   "kind": "vo",
+   "start": 110.127,
+   "end": 116.635,
+   "text": "An emergency exit between the garage and the bank had been tampered with, investigators believe, so it no longer closed properly."
+  },
+  {
+   "id": "b3",
+   "kind": "vo",
+   "start": 116.995,
+   "end": 122.059,
+   "text": "From there, they got past several security systems, down to an archive room in the basement."
+  },
+  {
+   "id": "b3b",
+   "kind": "vo",
+   "start": 122.419,
+   "end": 127.849,
+   "text": "Officials think they may have come close to being caught, shortly before they reached the vault. They weren't."
+  },
+  {
+   "id": "b4",
+   "kind": "vo",
+   "start": 128.209,
+   "end": 130.894,
+   "text": "They blocked the lock of the archive door with silicone."
+  },
+  {
+   "id": "b5",
+   "kind": "vo",
+   "start": 131.254,
+   "end": 134.011,
+   "text": "And on the other side of the archive wall was the vault."
+  },
+  {
+   "id": "b6",
+   "kind": "vo",
+   "start": 134.371,
+   "end": 140.242,
+   "text": "With a heavy industrial drill, they bored a hole about forty centimetres wide, straight through the concrete."
+  },
+  {
+   "id": "b7",
+   "kind": "vo",
+   "start": 140.602,
+   "end": 141.778,
+   "text": "Then they crawled through."
+  },
+  {
+   "id": "b8",
+   "kind": "vo",
+   "start": 142.138,
+   "end": 146.295,
+   "text": "At some point, a fire alarm was triggered. Possibly by the thieves themselves."
+  },
+  {
+   "id": "b9",
+   "kind": "vo",
+   "start": 146.655,
+   "end": 151.662,
+   "text": "That was the alarm on Saturday morning. The one everyone heard, and nobody followed into the vault."
+  },
+  {
+   "id": "b10",
+   "kind": "vo",
+   "start": 152.022,
+   "end": 160.444,
+   "text": "North Rhine-Westphalia's interior minister later explained why. Police had no right to search the bank without a warrant. It was a matter for the fire brigade."
+  },
+  {
+   "id": "b10b",
+   "kind": "vo",
+   "start": 160.804,
+   "end": 166.667,
+   "text": "Officers looked around, saw nothing wrong, and went back to their day. That, he said, was not unusual."
+  },
+  {
+   "id": "c3",
+   "kind": "card",
+   "start": 167.017,
+   "end": 168.817,
+   "text": "3 \u00b7 INSIDE THE VAULT"
+  },
+  {
+   "id": "c1",
+   "kind": "vo",
+   "start": 169.167,
+   "end": 174.423,
+   "text": "According to the bank's computer, the first box was opened at ten forty-five on Saturday morning."
+  },
+  {
+   "id": "c2",
+   "kind": "vo",
+   "start": 174.783,
+   "end": 178.096,
+   "text": "The last one it recorded, at two forty-four in the afternoon."
+  },
+  {
+   "id": "c3",
+   "kind": "vo",
+   "start": 178.456,
+   "end": 184.967,
+   "text": "Whether they really opened almost every box in four hours, or the system simply stopped counting, is still not clear."
+  },
+  {
+   "id": "c3b",
+   "kind": "vo",
+   "start": 185.327,
+   "end": 187.758,
+   "text": "Either way, by Sunday, the work was done."
+  },
+  {
+   "id": "c4",
+   "kind": "vo",
+   "start": 188.118,
+   "end": 192.874,
+   "text": "That night, witnesses saw several men in the car park stairwell, carrying big bags."
+  },
+  {
+   "id": "c5",
+   "kind": "vo",
+   "start": 193.234,
+   "end": 194.674,
+   "text": "And they did not take everything."
+  },
+  {
+   "id": "c6",
+   "kind": "vo",
+   "start": 195.034,
+   "end": 199.198,
+   "text": "They left Rolex watches behind. Watches with serial numbers can be traced."
+  },
+  {
+   "id": "c7",
+   "kind": "vo",
+   "start": 199.558,
+   "end": 203.633,
+   "text": "They left silver bars. Too heavy. They even left bundles of cash."
+  },
+  {
+   "id": "c8",
+   "kind": "vo",
+   "start": 203.993,
+   "end": 209.565,
+   "text": "What they wanted was what disappears easily. Money that can't be traced. Gold that can be melted."
+  },
+  {
+   "id": "c9",
+   "kind": "vo",
+   "start": 209.925,
+   "end": 214.98,
+   "text": "Before leaving, they sprayed ammonia and chlorine, and emptied fire extinguishers across the room."
+  },
+  {
+   "id": "c10",
+   "kind": "vo",
+   "start": 215.34,
+   "end": 220.013,
+   "text": "And they left false clues. Tufts of hair, reportedly, laid down to mislead."
+  },
+  {
+   "id": "c11",
+   "kind": "vo",
+   "start": 220.373,
+   "end": 224.305,
+   "text": "On Monday, at two minutes to four in the morning, another fire alarm went off."
+  },
+  {
+   "id": "c12",
+   "kind": "vo",
+   "start": 224.665,
+   "end": 229.964,
+   "text": "This time, firefighters got into the vault. More than half a million items lay scattered across the floor."
+  },
+  {
+   "id": "c12b",
+   "kind": "vo",
+   "start": 230.324,
+   "end": 235.274,
+   "text": "Papers, photographs, coins, letters. Many of them soaked by water and chemicals."
+  },
+  {
+   "id": "c4",
+   "kind": "card",
+   "start": 235.624,
+   "end": 237.424,
+   "text": "4 \u00b7 THE HUNT"
+  },
+  {
+   "id": "d1",
+   "kind": "vo",
+   "start": 237.774,
+   "end": 243.536,
+   "text": "That day, about two hundred customers were standing outside the bank, asking what was left of their boxes."
+  },
+  {
+   "id": "d2",
+   "kind": "vo",
+   "start": 243.896,
+   "end": 247.71,
+   "text": "The police chief called it one of the biggest criminal cases in the history of the state."
+  },
+  {
+   "id": "d2b",
+   "kind": "vo",
+   "start": 248.07,
+   "end": 254.53,
+   "text": "Its first estimate of the loss was anywhere between ten and ninety million euros. Within months, that number had climbed."
+  },
+  {
+   "id": "d3",
+   "kind": "vo",
+   "start": 254.89,
+   "end": 260.768,
+   "text": "At its peak, nearly three hundred officers worked on it. Twelve, thirteen hours a day. Seven days a week."
+  },
+  {
+   "id": "d3b",
+   "kind": "vo",
+   "start": 261.128,
+   "end": 265.26,
+   "text": "In January alone, a hundred and twenty more investigators were added to the team."
+  },
+  {
+   "id": "d4",
+   "kind": "vo",
+   "start": 265.62,
+   "end": 269.72,
+   "text": "They had cameras. Masked men. One wearing bright green gloves."
+  },
+  {
+   "id": "d5",
+   "kind": "vo",
+   "start": 270.08,
+   "end": 274.493,
+   "text": "A black Audi R S 6, and a white Mercedes van. Both on fake plates."
+  },
+  {
+   "id": "d6",
+   "kind": "vo",
+   "start": 274.853,
+   "end": 279.937,
+   "text": "One of those plates came from a car stolen in Hanover, more than two hundred kilometres away."
+  },
+  {
+   "id": "d7",
+   "kind": "vo",
+   "start": 280.297,
+   "end": 285.588,
+   "text": "Investigators collected about three hundred usable traces. Fingerprints. Shoe prints. Hair."
+  },
+  {
+   "id": "d8",
+   "kind": "vo",
+   "start": 285.948,
+   "end": 292.54,
+   "text": "They sorted and catalogued some fifty thousand recovered items, one by one, so customers could claim back what was theirs."
+  },
+  {
+   "id": "d8b",
+   "kind": "vo",
+   "start": 292.9,
+   "end": 299.594,
+   "text": "Customers had to come in by appointment, look at photographs, and point. That ring. That box. That envelope."
+  },
+  {
+   "id": "d9",
+   "kind": "vo",
+   "start": 299.954,
+   "end": 304.056,
+   "text": "In December, the case went on German television's most famous manhunt show."
+  },
+  {
+   "id": "d10",
+   "kind": "vo",
+   "start": 304.416,
+   "end": 309.141,
+   "text": "Police showed new photos of the Audi. Its sport rims. Its red seat belts."
+  },
+  {
+   "id": "d11",
+   "kind": "vo",
+   "start": 309.501,
+   "end": 315.899,
+   "text": "Viewers called in to say these were special options, configured by hand. Somebody had ordered that exact car."
+  },
+  {
+   "id": "d11b",
+   "kind": "vo",
+   "start": 316.259,
+   "end": 321.01,
+   "text": "A car like that isn't picked from a showroom. It's built to order, option by option."
+  },
+  {
+   "id": "d12",
+   "kind": "vo",
+   "start": 321.37,
+   "end": 323.584,
+   "text": "Police are still asking: who configured it?"
+  },
+  {
+   "id": "d12b",
+   "kind": "vo",
+   "start": 323.944,
+   "end": 332.954,
+   "text": "The state's interior minister had already listed the questions in public. How did they know where the vault was? Why did nobody hear the drill? Was the security simply too weak?"
+  },
+  {
+   "id": "c5",
+   "kind": "card",
+   "start": 333.304,
+   "end": 335.104,
+   "text": "5 \u00b7 WHO PAYS"
+  },
+  {
+   "id": "e1",
+   "kind": "vo",
+   "start": 335.454,
+   "end": 339.426,
+   "text": "So where did the money go? So far, nobody outside the gang knows."
+  },
+  {
+   "id": "e2",
+   "kind": "vo",
+   "start": 339.786,
+   "end": 348.417,
+   "text": "A criminologist told the German news agency the chances are low without a breakthrough. Gold is probably melted down. Cash is almost impossible to follow."
+  },
+  {
+   "id": "e3",
+   "kind": "vo",
+   "start": 348.777,
+   "end": 351.397,
+   "text": "Which leaves a second question. Who pays for it?"
+  },
+  {
+   "id": "e4",
+   "kind": "vo",
+   "start": 351.757,
+   "end": 356.663,
+   "text": "The bank says it was a victim too, and that its vault was secured to the recognised state of the art."
+  },
+  {
+   "id": "e5",
+   "kind": "vo",
+   "start": 357.023,
+   "end": 365.12,
+   "text": "It has handed back the contents of almost a thousand boxes, and paid out the ten thousand three hundred euros in more than seven hundred cases."
+  },
+  {
+   "id": "e6",
+   "kind": "vo",
+   "start": 365.48,
+   "end": 368.77,
+   "text": "But for people who kept far more than that, it's not even close."
+  },
+  {
+   "id": "e6b",
+   "kind": "vo",
+   "start": 369.13,
+   "end": 376.758,
+   "text": "One claim in court is about forty-nine thousand euros. Another, about four hundred thousand. The insurance pays ten thousand three hundred."
+  },
+  {
+   "id": "e7",
+   "kind": "vo",
+   "start": 377.118,
+   "end": 384.035,
+   "text": "Dozens of customers have sued. Thirty-three cases are waiting at the court in Essen. Their lawyer says up to a hundred more are coming."
+  },
+  {
+   "id": "e8",
+   "kind": "vo",
+   "start": 384.395,
+   "end": 387.677,
+   "text": "Then, a few days before the anniversary, came a report."
+  },
+  {
+   "id": "e9",
+   "kind": "vo",
+   "start": 388.037,
+   "end": 393.31,
+   "text": "Eighty-three pages, written for the Gelsenkirchen police by experts linked to the insurance industry."
+  },
+  {
+   "id": "e9b",
+   "kind": "vo",
+   "start": 393.67,
+   "end": 399.768,
+   "text": "It was commissioned by the police themselves, to answer one question. Was this vault protected the way a vault should be?"
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "start": 400.128,
+   "end": 407.576,
+   "text": "According to Der Spiegel, which has seen it, the vault had no separate electronic intrusion alarm. Its outer walls weren't monitored."
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "start": 407.936,
+   "end": 411.655,
+   "text": "There were no vibration sensors that would have sounded while the drill was still in the wall."
+  },
+  {
+   "id": "e12",
+   "kind": "vo",
+   "start": 412.015,
+   "end": 417.106,
+   "text": "And the surveillance had not changed, the report says, since January nineteen ninety-eight."
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "start": 417.466,
+   "end": 422.716,
+   "text": "The bank says it hasn't seen the report. It firmly rejects the claim that its systems weren't updated."
+  },
+  {
+   "id": "e14",
+   "kind": "vo",
+   "start": 423.076,
+   "end": 427.399,
+   "text": "The court cases are paused until a court-appointed expert gives a separate opinion."
+  },
+  {
+   "id": "e14b",
+   "kind": "vo",
+   "start": 427.759,
+   "end": 435.368,
+   "text": "Almost a year after the break-in, about thirty bank staff are still working on the aftermath. The bank calls it a process with no end date."
+  },
+  {
+   "id": "c6",
+   "kind": "card",
+   "start": 435.718,
+   "end": 438.918,
+   "text": "STATUS AS OF 30 DECEMBER 2026"
+  },
+  {
+   "id": "f1",
+   "kind": "vo",
+   "start": 439.268,
+   "end": 446.168,
+   "text": "So, one year later. More than three thousand boxes opened. A loss police put at over a hundred and fifty million euros."
+  },
+  {
+   "id": "f2",
+   "kind": "vo",
+   "start": 446.528,
+   "end": 450.325,
+   "text": "Three hundred traces. One Audi. A pair of green gloves."
+  },
+  {
+   "id": "f3",
+   "kind": "vo",
+   "start": 450.685,
+   "end": 453.573,
+   "text": "No arrests. And no public trace of the loot."
+  },
+  {
+   "id": "f3b",
+   "kind": "vo",
+   "start": 453.933,
+   "end": 457.402,
+   "text": "Hundreds of families who still don't know if they'll see their savings again."
+  },
+  {
+   "id": "f4",
+   "kind": "vo",
+   "start": 457.762,
+   "end": 466.004,
+   "text": "The investigator in charge of the evidence says he's almost certain they hold traces of the thieves, and that one day there will be an arrest. He won't say when."
+  },
+  {
+   "id": "f5",
+   "kind": "vo",
+   "start": 466.364,
+   "end": 474.618,
+   "text": "Until then, it all comes back to one Saturday morning. An alarm that rang, a shutter nobody opened, and a vault that was already being emptied."
+  },
+  {
+   "id": "f6",
+   "kind": "vo",
+   "start": 474.978,
+   "end": 479.131,
+   "text": "This is Siphon Files. Every claim in this video is sourced in the description."
+  },
+  {
+   "id": "c7",
+   "kind": "card",
+   "start": 479.481,
+   "end": 482.481,
+   "text": "SOURCES IN THE DESCRIPTION"
+  }
+ ],
+ "total": 485.831
+}
