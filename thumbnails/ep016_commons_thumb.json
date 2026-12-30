@@ -1,42 +1,58 @@
 {
- "photo": "assets/commons/sparkasse_buer_nienhofstrasse.jpg",
- "pre": [
-  450,
+ "bgphoto": "assets/commons/sparkasse_buer_nienhofstrasse.jpg",
+ "bgpre": [
   300,
-  2650,
+  250,
+  3000,
   2300
  ],
- "focus": [
-  0.55,
+ "bgfocus": [
+  0.5,
   0.5
+ ],
+ "bgbright": 0.7,
+ "photo": "assets/commons/herbert_reul_2024.jpg",
+ "pre": [
+  0,
+  250,
+  3636,
+  4600
+ ],
+ "pw": 520,
+ "px": 760,
+ "focus": [
+  0.5,
+  0.4
  ],
  "side": "left",
  "dark": [
   560,
-  300
+  240
  ],
- "bright": 0.8,
- "sat": 0.95,
- "contrast": 1.25,
+ "maxw": 560,
  "y": 40,
+ "vignette": [
+  0.5,
+  0.4,
+  300,
+  200
+ ],
+ "feather": 150,
  "lines": [
   [
    "€150",
    "Y",
-   210
+   200
   ],
   [
    "MILLION",
    "W",
-   140
+   130
   ],
   [
    "NO ARRESTS.",
    "R",
-   130
+   120
   ]
- ],
- "pw": 860,
- "px": 420,
- "feather": 180
+ ]
 }
