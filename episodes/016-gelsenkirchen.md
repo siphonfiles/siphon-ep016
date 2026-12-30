@@ -43,20 +43,20 @@ Script v1, 84 lines, 1370 words. Facts: research/ep016-facts.md.
 
 **[CARD 1.8s] 3 · INSIDE THE VAULT**
 
-- `c1` According to the bank's computer, the first box was opened at ten forty-five on Saturday morning.  _[S2]_
-- `c2` The last one it recorded, at two forty-four in the afternoon.  _[S2]_
-- `c3` Whether they really opened almost every box in four hours, or the system simply stopped counting, is still not clear.  _[S2]_
-- `c3b` Either way, by Sunday, the work was done.  _[S1, S2]_
-- `c4` That night, witnesses saw several men in the car park stairwell, carrying big bags.  _[S1]_
-- `c5` And they did not take everything.  _[S4]_
-- `c6` They left Rolex watches behind. Watches with serial numbers can be traced.  _[S4]_
-- `c7` They left silver bars. Too heavy. They even left bundles of cash.  _[S4]_
-- `c8` What they wanted was what disappears easily. Money that can't be traced. Gold that can be melted.  _[S4]_
-- `c9` Before leaving, they sprayed ammonia and chlorine, and emptied fire extinguishers across the room.  _[S4]_
-- `c10` And they left false clues. Tufts of hair, reportedly, laid down to mislead.  _[S4]_
-- `c11` On Monday, at two minutes to four in the morning, another fire alarm went off.  _[S1]_
-- `c12` This time, firefighters got into the vault. More than half a million items lay scattered across the floor.  _[S1]_
-- `c12b` Papers, photographs, coins, letters. Many of them soaked by water and chemicals.  _[S1]_
+- `k1` According to the bank's computer, the first box was opened at ten forty-five on Saturday morning.  _[S2]_
+- `k2` The last one it recorded, at two forty-four in the afternoon.  _[S2]_
+- `k3` Whether they really opened almost every box in four hours, or the system simply stopped counting, is still not clear.  _[S2]_
+- `k3b` Either way, by Sunday, the work was done.  _[S1, S2]_
+- `k4` That night, witnesses saw several men in the car park stairwell, carrying big bags.  _[S1]_
+- `k5` And they did not take everything.  _[S4]_
+- `k6` They left Rolex watches behind. Watches with serial numbers can be traced.  _[S4]_
+- `k7` They left silver bars. Too heavy. They even left bundles of cash.  _[S4]_
+- `k8` What they wanted was what disappears easily. Money that can't be traced. Gold that can be melted.  _[S4]_
+- `k9` Before leaving, they sprayed ammonia and chlorine, and emptied fire extinguishers across the room.  _[S4]_
+- `k10` And they left false clues. Tufts of hair, reportedly, laid down to mislead.  _[S4]_
+- `k11` On Monday, at two minutes to four in the morning, another fire alarm went off.  _[S1]_
+- `k12` This time, firefighters got into the vault. More than half a million items lay scattered across the floor.  _[S1]_
+- `k12b` Papers, photographs, coins, letters. Many of them soaked by water and chemicals.  _[S1]_
 
 **[CARD 1.8s] 4 · THE HUNT**
 

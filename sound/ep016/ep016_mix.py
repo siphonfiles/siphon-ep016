@@ -25,7 +25,7 @@ GAP_CARD = 0.35
 LEAD_IN = 0.6
 TAIL = 3.0
 # (track, first beat id, last beat id) — music only here
-MUSIC = [("clockwork", "t1", "t6b"), ("spy_wire", "b1", "b7"), ("vault_run", "c1", "c9"),
+MUSIC = [("clockwork", "t1", "t6b"), ("spy_wire", "b1", "b7"), ("vault_run", "k1", "k9"),
          ("memory_piano", "f1", None)]
 MUSIC_DB = -21.0
 DUCK_DB = -9.0

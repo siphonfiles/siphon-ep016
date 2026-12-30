@@ -229,6 +229,21 @@ elif THEME == "ep015":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep016 (Gelsenkirchen vault heist, one year later): concrete charcoal, sodium-orange car-park light,
+# warm paper white, red only for the alarm and the theft; backdrop: a faint wall of safe deposit boxes whose doors
+# swing open one by one, plus a slow torch beam. Inter / JetBrains Mono / Noto Serif.
+elif THEME == "ep016":
+    BG = (0x0E / 255, 0x10 / 255, 0x13 / 255)
+    AMBER = (0xF0 / 255, 0x90 / 255, 0x2E / 255)
+    INK = (0xEE / 255, 0xEC / 255, 0xE7 / 255)
+    GREY = (0x8E / 255, 0x94 / 255, 0x9A / 255)
+    DIM = (0x1B / 255, 0x1E / 255, 0x22 / 255)
+    RED = (0xE2 / 255, 0x46 / 255, 0x3F / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -884,6 +899,53 @@ def backdrop_fanout(ctx, t):
     ctx.restore()
 
 
+def backdrop_boxes(ctx, t):
+    """ep016 backdrop: a faint wall of safe deposit boxes; a door swings open every few seconds; a slow torch beam."""
+    ctx.save()
+    cols, rows = 14, 8
+    bw, bh, gap = 74, 46, 10
+    x0, y0 = W - cols * (bw + gap) - 60, (H - rows * (bh + gap)) / 2
+    n = cols * rows
+    opened = int(t / 2.6) % (n + 1)
+    order = [(k * 37) % n for k in range(n)]
+    open_set = set(order[:opened])
+    beam = (W * 0.55) + math.sin(t * 0.25) * W * 0.3
+    for k in range(n):
+        cx, cy = k % cols, k // cols
+        x = x0 + cx * (bw + gap)
+        y = y0 + cy * (bh + gap)
+        lit = max(0.0, 1 - abs(x + bw / 2 - beam) / 320)
+        al = 0.035 + 0.05 * lit
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], al)
+        ctx.set_line_width(1.2)
+        ctx.rectangle(x, y, bw, bh)
+        ctx.stroke()
+        if k in open_set:
+            ctx.set_source_rgba(0, 0, 0, 0.25)
+            ctx.rectangle(x + 1, y + 1, bw - 2, bh - 2)
+            ctx.fill()
+            ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], al * 1.4)
+            ctx.move_to(x, y)
+            ctx.line_to(x - 18, y + 8)
+            ctx.line_to(x - 18, y + bh - 8)
+            ctx.line_to(x, y + bh)
+            ctx.stroke()
+        else:
+            ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], al * 1.2)
+            ctx.arc(x + bw - 14, y + bh / 2, 3, 0, 2 * math.pi)
+            ctx.fill()
+    g = cairo.RadialGradient(beam, H * 0.5, 20, beam, H * 0.5, 420)
+    g.add_color_stop_rgba(0, AMBER[0], AMBER[1], AMBER[2], 0.035)
+    g.add_color_stop_rgba(1, AMBER[0], AMBER[1], AMBER[2], 0)
+    ctx.set_source(g)
+    ctx.rectangle(0, 0, W, H)
+    ctx.fill()
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.06)
+    ctx.rectangle(0, H - 64, W, 1.5)
+    ctx.fill()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -922,6 +984,8 @@ def _render_frame(i):
         backdrop_orderbook(ctx, t)
     elif THEME == "ep015":
         backdrop_fanout(ctx, t)
+    elif THEME == "ep016":
+        backdrop_boxes(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
