@@ -1,0 +1,42 @@
+{
+ "photo": "assets/commons/sparkasse_buer_nienhofstrasse.jpg",
+ "pre": [
+  450,
+  300,
+  2650,
+  2300
+ ],
+ "focus": [
+  0.55,
+  0.5
+ ],
+ "side": "left",
+ "dark": [
+  560,
+  300
+ ],
+ "bright": 0.8,
+ "sat": 0.95,
+ "contrast": 1.25,
+ "y": 40,
+ "lines": [
+  [
+   "€150",
+   "Y",
+   210
+  ],
+  [
+   "MILLION",
+   "W",
+   140
+  ],
+  [
+   "NO ARRESTS.",
+   "R",
+   130
+  ]
+ ],
+ "pw": 860,
+ "px": 420,
+ "feather": 180
+}
